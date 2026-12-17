@@ -1,7 +1,7 @@
 # Hotel El Edén Parque del Café — notas de la propuesta
 
 Sitio **multipágina** (7 páginas), estático, sin build ni npm. Mismo proceso que
-[`hotel-tres-altares`](../hotel-tres-altares/NOTAS.md).
+[`hotel-tres-altares`](https://github.com/bayronlondonoc/hotel-tres-altares/blob/main/NOTAS.md).
 
 ---
 
