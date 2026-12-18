@@ -2,7 +2,7 @@
 
 Propuesta de rediseño web para **Hotel El Edén Parque del Café** — Montenegro, Quindío. Sitio estático (HTML + CSS + JS, sin build, sin npm).
 
-**Ver en vivo:** https://bayronlondonoc.github.io/hotel-eden-parque-del-cafe/
+**Ver en vivo:** https://tinto-y-codigo.github.io/hotel-eden-parque-del-cafe/
 
 Estado: completo.
 
